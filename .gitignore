@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# Data & Video
+data/
+*.mp4
+*.avi
+*.mov
+
+# DS_Store
+.DS_Store
