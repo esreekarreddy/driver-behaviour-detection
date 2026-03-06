@@ -2,3 +2,5 @@ transformers>=4.35.0
 torch>=2.0.0
 opencv-python>=4.8.0
 Pillow>=10.0.0
+mediapipe>=0.10.32
+numpy>=1.24.0
